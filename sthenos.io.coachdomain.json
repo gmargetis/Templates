@@ -1,0 +1,20 @@
+{
+    "providerId": "sthenos.io",
+    "providerName": "Sthenos",
+    "serviceId": "coachdomain",
+    "serviceName": "Sthenos coach domain",
+    "version": 1,
+    "logoUrl": "https://sthenos.io/landing/img/mark2-512.png",
+    "description": "Points the coach's own domain (for example app.yourbrand.com) at Sthenos, so their page, packages and app open at that address.",
+    "variableDescription": "No variables. The coach picks the host (app, www, or the bare domain) in the apply link.",
+    "syncBlock": false,
+    "syncPubKeyDomain": "domainconnect.sthenos.io",
+    "records": [
+        {
+            "type": "A",
+            "host": "@",
+            "pointsTo": "89.167.1.144",
+            "ttl": 3600
+        }
+    ]
+}
